@@ -1,0 +1,124 @@
+# -----------------------
+# Gradle / Java
+# -----------------------
+
+.gradle/
+build/
+out/
+
+# Gradle wrapper files are part of the repo — don't ignore gradle/wrapper
+# but ignore caches and other generated wrapper output
+
+# Ignore compiled Java classes
+*.class
+
+# Java archive files (build artifacts)
+*.jar
+*.war
+*.ear
+
+# -----------------------
+# IDEs
+# -----------------------
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# NetBeans
+nbproject/private/
+
+# -----------------------
+# Operating system files
+# -----------------------
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Linux swap files and editors
+*~
+*.swp
+*.swo
+
+# -----------------------
+# Node / frontend
+# -----------------------
+
+node_modules/
+
+# -----------------------
+# Application specific files / secrets
+# -----------------------
+
+# Local properties and environment files (do not store secrets)
+.env
+.env.*
+local.properties
+secret.properties
+*.jks
+credentials.yml
+secrets.yml
+
+# Optionally: a dedicated DB config file if you add it — don't commit credentials
+# e.g. src/main/resources/db.properties
+src/main/resources/db.properties
+
+# -----------------------
+# Database files
+# -----------------------
+
+# SQLite / DB files
+*.db
+*.sqlite
+
+# -----------------------
+# Logs, coverage, and caches
+# -----------------------
+
+# Logs
+*.log
+
+# Test results, coverage, and reports
+/test-results/
+/test-output/
+coverage/
+jacoco.exec
+
+# Gradle build cache & gradle daemon
+/gradle/daemon/
+
+# -----------------------
+# OSX VCS
+# -----------------------
+
+# Generated files
+*.class
+*.log
+
+# -----------------------
+# Misc
+# -----------------------
+
+# Ignore generated resource files
+src/main/resources/schema.sql.bak
+
+# exclude local file with user-specific settings
+IdeaProjectSettings/
+
+# Local run/debug settings
+run/**/ .*run.xml
+
+# End of file
